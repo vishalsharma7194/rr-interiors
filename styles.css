@@ -393,3 +393,11 @@ svg.fill { fill: currentColor; stroke: none; }
   .lightbox__nav { top: auto; bottom: 20px; margin: 0; }
   .cta-band__inner .btn { width: 100%; }
 }
+
+/* ---------- Call buttons ---------- */
+.btn--call svg { width: 18px; height: 18px; }
+.footer__actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.call-float { position: fixed; left: 24px; bottom: 24px; z-index: 60; width: 58px; height: 58px; border-radius: 50%; background: var(--gold); color: var(--navy); display: grid; place-items: center; box-shadow: 0 12px 30px -8px rgba(0,0,0,.45); transition: transform .3s var(--ease); }
+.call-float::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--gold); animation: pulse 2.4s infinite; }
+.call-float:hover { transform: scale(1.08); }
+.call-float svg { width: 26px; height: 26px; }
